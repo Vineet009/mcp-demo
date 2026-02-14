@@ -1,0 +1,11 @@
+# MCP SDK
+mcp>=1.0.0
+
+# LangChain and LangGraph
+langchain>=0.1.0
+langchain-google-genai>=1.0.0
+langgraph>=0.0.20
+langchain-core>=0.1.0
+
+# Additional dependencies
+python-dotenv>=1.0.0
